@@ -1,7 +1,7 @@
-*測試一
-**C
+#測試一
+##C
     #include<stdio.h>   
     int main(void){   
         printf("Hello World!");   
     }
-*測試二
+#測試二
