@@ -143,14 +143,14 @@ r5.reduce();
 r4.reduce();
 console.log(r5.toString());
 console.log(r4.toString());
-/*
+```
+```
 r5 = (23/2 + 154/4)
 r4 = 128/1024
 r3 = (154/4 - 23/2)
 約分(r5)
 約分(r4)
 約分(r3)
-*/
 ```
 #### 輸出:
 ```
