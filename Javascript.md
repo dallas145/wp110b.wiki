@@ -238,6 +238,26 @@ p.distance(p2)= 1.7320508075688772
 ### [範例原始碼](https://github.com/dallas145/wp110b/tree/master/homework/js)
 --------
 ## 其他
+
+### ` alert() `、` confirm() `、` prompt() `範例
+```
+function A(){
+    alert("This is Alert.");
+}
+function B(){
+    if(confirm("This is confirm")==true)alert("You agree.");
+    else alert("You don't agree.");
+}
+function C(){
+    var n=prompt("This is prompt, try to enter something.");
+    if(n==""||n==null)alert("You enter nothing.");
+    else alert(n);
+}
+```
+[example](https://dallas145.github.io/wp110b/homework/example/ex5.html)
+
+##
+
 其他細節請前往:
 * [W3School](https://www.w3schools.com/js/default.asp)
 * [菜鸟教程](https://www.runoob.com/js/js-tutorial.html)
