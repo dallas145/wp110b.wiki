@@ -234,7 +234,9 @@ p.dot(p2)= 20
 p.sub(p2).length()= 1.7320508075688772
 p.distance(p2)= 1.7320508075688772
 ```
-
+--------
+### [範例原始碼](https://github.com/dallas145/wp110b/tree/master/homework/js)
+--------
 ## 其他
 其他細節請前往:
 * [W3School](https://www.w3schools.com/js/default.asp)
