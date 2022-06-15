@@ -250,8 +250,8 @@ function B(){
 }
 function C(){
     var n=prompt("This is prompt, try to enter something.");
-    if(n==""||n==null)alert("You enter nothing.");
-    else alert(n);
+    if(n==""||n==null)alert("You entered nothing.");
+    else alert("You entered: "+n);
 }
 ```
 [example](https://dallas145.github.io/wp110b/homework/example/ex5.html)
