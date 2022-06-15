@@ -3,3 +3,5 @@
 * [HTML](HTML)
 * [CSS](CSS)
 * [JavaScript](javascript)
+* [Deno](deno)
+* [Git](git)
